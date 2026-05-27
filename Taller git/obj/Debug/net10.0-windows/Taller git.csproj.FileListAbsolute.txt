@@ -1,0 +1,16 @@
+C:\tallergit\sistema-escolar\Taller git\bin\Debug\net10.0-windows\Taller git.exe
+C:\tallergit\sistema-escolar\Taller git\bin\Debug\net10.0-windows\Taller git.deps.json
+C:\tallergit\sistema-escolar\Taller git\bin\Debug\net10.0-windows\Taller git.runtimeconfig.json
+C:\tallergit\sistema-escolar\Taller git\bin\Debug\net10.0-windows\Taller git.dll
+C:\tallergit\sistema-escolar\Taller git\bin\Debug\net10.0-windows\Taller git.pdb
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\Taller_git.Form1.resources
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\Taller git.csproj.GenerateResource.cache
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\Taller git.GeneratedMSBuildEditorConfig.editorconfig
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\Taller git.AssemblyInfoInputs.cache
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\Taller git.AssemblyInfo.cs
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\Taller git.csproj.CoreCompileInputs.cache
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\Taller git.dll
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\refint\Taller git.dll
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\Taller git.pdb
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\Taller git.genruntimeconfig.cache
+C:\tallergit\sistema-escolar\Taller git\obj\Debug\net10.0-windows\ref\Taller git.dll
