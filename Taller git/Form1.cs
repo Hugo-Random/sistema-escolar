@@ -11,5 +11,10 @@ namespace Taller_git
         {
             MessageBox.Show("Esta es la pantalla principal");
         }
+
+        private void pictureBox1_Click_1(object sender, EventArgs e)
+        {
+
+        }
     }
 }

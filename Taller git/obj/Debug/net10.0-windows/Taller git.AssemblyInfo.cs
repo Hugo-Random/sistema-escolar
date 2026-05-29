@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Taller git")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5e3a2db631cc9e085c6aa3c48941fbb21c1b4ba4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b5cc2d7d4abe70acfeac247335976466e27c232")]
 [assembly: System.Reflection.AssemblyProductAttribute("Taller git")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Taller git")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
